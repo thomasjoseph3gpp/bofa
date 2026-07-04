@@ -1,0 +1,62 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+terraform.tfvars
+.terraform.lock.hcl
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terragrunt
+*.terragrunt*
+
+# Provider binaries (IMPORTANT)
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Terraform plugin directories
+.terraform.d/
+terraform-provider-*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# AWS credentials
+*.pem
+*.pem
+*.key
+*.crt
+
+# Large data files
+*.csv
+*.parquet
+*.json
+data/
+*.zip
+*.tar.gz
+*.tgz
